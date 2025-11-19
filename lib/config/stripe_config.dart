@@ -1,3 +1,6 @@
+import 'package:flutter_dotenv/flutter_dotenv.dart';
+
 class StripeConfig {
-  static const String publishableKey = 'pk_test_51SUKziKolfnDJm2QrxJmWq0THXFj8Hwmo5UyTChco1jqX8vLFNd3YnvOQ6v9qiyCcAvunX46WDU486C28fMpUWhR00ylVJyafr';
+  static String get publishableKey =>
+      dotenv.env['STRIPE_PUBLISHABLE_KEY'] ?? '';
 }

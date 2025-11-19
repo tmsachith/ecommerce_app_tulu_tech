@@ -64,7 +64,6 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return WillPopScope(
       onWillPop: () async {
-        // Exit the app when back button is pressed
         return true;
       },
       child: Scaffold(
